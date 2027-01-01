@@ -38,7 +38,6 @@ PostgreSQL · Supabase · SQLite · Docker · Git · GitHub Actions
 
 ## Other Projects
 
-- **AI Workforce System** — Multi-agent automation for business prospecting and lead management. In development.
 - **Web Scraping & Reporting** — Automated data extraction, processing, and reporting workflows.
 
 ## Continuous Learning
