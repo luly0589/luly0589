@@ -1,4 +1,4 @@
-![Julissa Martinez — AI Automation & Software Development. Hi there!](assets/profile-banner.webp)
+![Julissa Martinez — AI Automation & Software Development. Hi there!](assets/profile-banner-animated.gif)
 
 ## Featured projects
 
