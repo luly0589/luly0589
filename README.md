@@ -4,10 +4,20 @@
 
 Explore my pinned projects below or open a portfolio showcase.
 
-| **[JUMA AI Ads Intelligence](https://github.com/luly0589/JUMA-AI-Ads-Intelligence-Showcase)** | **[Ambar's Space Journal](https://github.com/luly0589/Ambar-Space-Journal-Showcase)** |
-| :--- | :--- |
-| [![Actual JUMA AI Ads Intelligence dashboard with synthetic demo data](https://raw.githubusercontent.com/luly0589/JUMA-AI-Ads-Intelligence-Showcase/main/assets/dashboard.webp)](https://github.com/luly0589/JUMA-AI-Ads-Intelligence-Showcase) | [![Actual Ambar's Space Journal Windows interface](https://raw.githubusercontent.com/luly0589/Ambar-Space-Journal-Showcase/main/assets/ambar-home.webp)](https://github.com/luly0589/Ambar-Space-Journal-Showcase) |
-| Advertising analytics and profitability dashboards. **Functional local prototype.** | Windows desktop app for journaling and creative writing. **In development.** |
+<table>
+  <tr>
+    <th width="50%"><a href="https://github.com/luly0589/JUMA-AI-Ads-Intelligence-Showcase">JUMA AI Ads Intelligence</a></th>
+    <th width="50%"><a href="https://github.com/luly0589/Ambar-Space-Journal-Showcase">Ambar's Space Journal</a></th>
+  </tr>
+  <tr>
+    <td align="center" valign="middle"><a href="https://github.com/luly0589/JUMA-AI-Ads-Intelligence-Showcase"><img height="200" src="https://raw.githubusercontent.com/luly0589/JUMA-AI-Ads-Intelligence-Showcase/main/assets/dashboard.webp" alt="Actual JUMA AI Ads Intelligence dashboard with synthetic demo data"></a></td>
+    <td align="center" valign="middle"><a href="https://github.com/luly0589/Ambar-Space-Journal-Showcase"><img height="200" src="https://raw.githubusercontent.com/luly0589/Ambar-Space-Journal-Showcase/main/assets/ambar-home.webp" alt="Actual Ambar's Space Journal Windows interface"></a></td>
+  </tr>
+  <tr>
+    <td valign="top">Advertising analytics and profitability dashboards. <strong>Functional local prototype.</strong></td>
+    <td valign="top">Windows desktop app for journaling and creative writing. <strong>In development.</strong></td>
+  </tr>
+</table>
 
 ## About me
 
